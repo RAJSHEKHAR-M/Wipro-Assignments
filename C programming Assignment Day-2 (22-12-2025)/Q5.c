@@ -1,0 +1,14 @@
+// Write a recursive function to print 1 to 10
+
+#include <stdio.h>
+void printNumbers(int n) {
+    if (n > 10) {
+        return;
+    }
+    printf("%d\n", n);
+    printNumbers(n + 1);
+}
+int main() {
+    printNumbers(1);
+    return 0;
+}
